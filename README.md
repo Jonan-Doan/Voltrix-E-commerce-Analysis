@@ -103,12 +103,21 @@ Throughout the years, the refund rate has increased alongside the price point. V
 
 ### By Marketing Channel
 
+**_Including all Marketing Channel Refund Rate:_**
+
 <div align = "center">
  
 <img width="1163" height="351" alt="image" src="https://github.com/user-attachments/assets/6539816d-e1df-470a-9470-4329e6f2f592" />
 
 </div>
 
+**_Excluding "Unknown" to show Refund Rate across other Marketing Channel:_**
+
+<div align = "center">
+ 
+<img width="1161" height="355" alt="image" src="https://github.com/user-attachments/assets/7825de3c-2f81-407c-bf9a-f1531f28aaaf" />
+
+</div>
 This analysis demonstrates how **order volume** across marketing channels **shapes refund growth rates**. For instance, Direct drives the highest order volume of any channel, yet maintains one of the lowest refund rates (7.57% average rate), proving that scale alone does not make a channel riskier. In contrast, **low-volume channels** are highly susceptible to **statistical volatility**. For example, “Unknown” (which isn’t a true marketing channel) spiked to a 100% refund rate in several months; because it contains only a handful of orders, **a single refund drastically swings the percentage**. Social Media generates the second-highest overall refund rate but obscures similar monthly volatility, peaking at ~24%. This spike likely reflects the same **low-volume distortion** rather than a fundamental shift in customer behavior.
 
 ### By Purchase Platform
