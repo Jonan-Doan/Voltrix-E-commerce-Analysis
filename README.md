@@ -103,7 +103,7 @@ Throughout the years, the refund rate has increased alongside the price point. V
 
 ### By Marketing Channel
 
-**_Including all Marketing Channel Refund Rate:_**
+**_All Channels (Including "Unknown")_**
 
 <div align = "center">
  
@@ -111,7 +111,7 @@ Throughout the years, the refund rate has increased alongside the price point. V
 
 </div>
 
-**_Excluding "Unknown" to show Refund Rate across other Marketing Channel:_**
+**_Core Channels (Excluding "Unknown")_**
 
 <div align = "center">
  
